@@ -10,10 +10,10 @@ glm_DEPENDENCIES =      sh4zam
 # This port uses CMake.
 glm_PORT_BUILD =        cmake
 
-# Upstream fork branch until merged into https://github.com/g-truc/glm
+# Dreamcast / SH4ZAM port repository
 glm_GIT_REPO =          https://github.com/hlabrand/glm
-glm_GIT_BRANCH =        feat/sh4zam-backend
-glm_GIT_HASH =          b5126cf1c694108abe58a4e4686e098ef632ff0d
+glm_GIT_BRANCH =        dreamcast
+glm_GIT_HASH =          382321dd59bb92b3461569d62ee1debc97b7d8bb
 glm_DOWNLOAD_URL =      ${glm_GIT_REPO}/archive/${glm_GIT_HASH}.tar.gz
 
 # CMake configuration
