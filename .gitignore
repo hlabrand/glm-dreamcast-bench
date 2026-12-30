@@ -1,0 +1,11 @@
+# Nested upstream/fork git repositories & host install prefix
+/glm/
+/sh4zam/
+/host-prefix/
+
+# CMake & KOS build outputs
+/build-*/
+/*/build*/
+*.o
+*.obj
+*.elf

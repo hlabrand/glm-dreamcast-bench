@@ -1,0 +1,9 @@
+OpenGL Mathematics (GLM) is a header-only C++ mathematics library for graphics
+software based on the OpenGL Shading Language (GLSL) specifications.
+
+This KallistiOS port enables the SH4ZAM backend (GLM_FORCE_SH4ZAM) by default,
+accelerating vector, matrix, trigonometry, and quaternion routines on the
+Sega Dreamcast's Hitachi SH-4 FPU (FIPR, FSQRT, FSRRA, FSCA, and XMTRX/FTRV).
+
+URL: https://github.com/g-truc/glm
+     https://github.com/hlabrand/glm for the fork
